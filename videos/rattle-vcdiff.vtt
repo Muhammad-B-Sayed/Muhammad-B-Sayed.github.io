@@ -1,0 +1,85 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:03.900 line:0
+[Electronic music] Introducing Rattle VCDIFF.
+
+00:00:04.000 --> 00:00:06.900 line:0
+Why download the whole file again?
+
+00:00:06.900 --> 00:00:09.900 line:0
+A patch says what to reuse and what to add.
+
+00:00:10.000 --> 00:00:12.950 line:0
+The decoder copies "Hello, " from the old file.
+
+00:00:12.950 --> 00:00:15.650 line:0
+[Tiles click] Add "world!" from the patch.
+
+00:00:15.650 --> 00:00:17.950 line:0
+The new file says "Hello, world!"
+
+00:00:18.000 --> 00:00:21.150 line:0
+Apply a 45 MB patch to the old Go archive.
+
+00:00:21.150 --> 00:00:24.000 line:0
+The updated file is 469 MB.
+
+00:00:24.000 --> 00:00:26.700 line:0
+This patch has 56 sections.
+
+00:00:26.700 --> 00:00:29.900 line:0
+Several cores can rebuild them at once.
+
+00:00:30.000 --> 00:00:33.950 line:0
+[Click] 182 milliseconds. Every byte matches.
+
+00:00:34.000 --> 00:00:37.100 line:0
+Four decoders apply the same patch.
+
+00:00:37.100 --> 00:00:41.900 line:0
+Rattle VCDIFF wins the Go race on Linux.
+
+00:00:42.000 --> 00:00:44.950 line:0
+2.98 times as fast as xdelta3 over 20 patches.
+
+00:00:44.950 --> 00:00:47.900 line:0
+5.47 times as fast as Google Open-VCDIFF.
+
+00:00:48.000 --> 00:00:50.950 line:0
+[Clicks] 64% less time than xdelta-rs.
+
+00:00:50.950 --> 00:00:53.900 line:0
+43% less time than Lotlab rxdelta.
+
+00:00:54.000 --> 00:00:56.950 line:0
+Built in Rattle, a Rust-like language.
+
+00:00:56.950 --> 00:00:59.900 line:0
+Rattle checks proofs about what code does.
+
+00:01:00.000 --> 00:01:03.000 line:0
+Three decoder cores use different techniques.
+
+00:01:03.000 --> 00:01:05.900 line:0
+All must match one reference decoder.
+
+00:01:06.000 --> 00:01:08.950 line:0
+One bit changes in the patch checksum.
+
+00:01:08.950 --> 00:01:11.900 line:0
+[Low click] The existing file stays intact.
+
+00:01:12.000 --> 00:01:15.900 line:0
+Fastest median on all 20 Linux patch tests.
+
+00:01:16.000 --> 00:01:18.080 line:0
+Native macOS and Windows previews.
+
+00:01:18.080 --> 00:01:20.970 line:0
+Compared with xdelta3, Open-VCDIFF and Lotlab.
+
+00:01:21.000 --> 00:01:23.900 line:0
+[Music resolves] Rattle VCDIFF.
+
+00:01:23.900 --> 00:01:27.000 line:0
+github.com/Muhammad-B-Sayed/rattle-vc-diff
