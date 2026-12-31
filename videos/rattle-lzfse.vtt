@@ -1,0 +1,99 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.360 line:0
+[Soft chimes] One image, 2,073,600 pixels.
+
+00:00:02.420 --> 00:00:04.970 line:0
+At three bytes per pixel, that's 6.22 MB.
+
+00:00:05.000 --> 00:00:07.920 line:0
+LZFSE compresses it to 1.73 MB.
+How do we get the image back?
+
+00:00:08.000 --> 00:00:10.420 line:0
+[Beat starts] Compression
+shrinks the file.
+
+00:00:10.460 --> 00:00:13.950 line:0
+Rattle LZFSE decompresses the file.
+[Chime] The image is back.
+
+00:00:14.000 --> 00:00:17.840 line:0
+Rattle LZFSE,
+a formally verified file decompressor.
+
+00:00:18.020 --> 00:00:21.920 line:0
+Look closer. The image fills the screen,
+then breaks into pixels.
+
+00:00:22.000 --> 00:00:25.690 line:0
+One blue pixel takes three bytes.
+Red 35, green 130, blue 255.
+
+00:00:25.760 --> 00:00:28.950 line:0
+Copy this pixel four times.
+That adds twelve bytes.
+
+00:00:29.000 --> 00:00:31.890 line:0
+[Clicks] Each new pixel is copied
+from the last.
+
+00:00:31.900 --> 00:00:34.400 line:0
+Five blue pixels shrink into the image.
+
+00:00:34.460 --> 00:00:37.900 line:0
+The image is back to 6.22 MB.
+[Chime] Every byte matches.
+
+00:00:38.000 --> 00:00:39.980 line:0
+What if the last byte is missing?
+
+00:00:40.000 --> 00:00:42.210 line:0
+[Low thud] Rattle rejects the file.
+
+00:00:42.300 --> 00:00:45.250 line:0
+Scalar, AVX2 and AVX-512
+share one reference.
+
+00:00:45.300 --> 00:00:49.930 line:0
+Rattle proves they return the same bytes
+or the same error at the same position.
+
+00:00:50.000 --> 00:00:53.900 line:0
+[Beat builds] 33 decoder families.
+11 held-out files. One CPU core.
+
+00:00:54.000 --> 00:00:57.030 line:0
+Rattle AVX-512 hits 2.200 GB/s
+on a Ryzen 9 8945HS.
+
+00:00:57.040 --> 00:00:59.920 line:0
+Crush reaches 1.990 GB/s.
+Apple C reaches 1.259 GB/s.
+
+00:01:00.000 --> 00:01:02.340 line:0
+Rattle is 10.6% faster than Crush
+
+00:01:02.350 --> 00:01:05.900 line:0
+and 74.8% faster than Apple C
+on the 11-file geometric mean.
+
+00:01:06.000 --> 00:01:08.710 line:0
+[Rapid clicks] One bar per pass
+shows the lead.
+
+00:01:08.720 --> 00:01:11.840 line:0
+Rattle won all 64 passes.
+Crush led on both font files.
+
+00:01:11.900 --> 00:01:15.080 line:0
+[Beat drops out]
+The bars form a spinning glass ring.
+
+00:01:15.150 --> 00:01:18.080 line:0
+Rattle LZFSE, a formally verified
+file decompressor.
+
+00:01:18.100 --> 00:01:21.960 line:0
+github.com/Muhammad-B-Sayed/rattle-lzfse-decoder
+[Music fades]
