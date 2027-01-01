@@ -1,10 +1,12 @@
 WEBVTT
 
 00:00:00.000 --> 00:00:02.360 line:0
-[Soft chimes] One image, 2,073,600 pixels.
+[Soft chimes] Can we decompress
+faster than macOS?
 
 00:00:02.420 --> 00:00:04.970 line:0
-At three bytes per pixel, that's 6.22 MB.
+2,073,600 pixels. Three bytes each.
+The image takes 6.22 MB.
 
 00:00:05.000 --> 00:00:07.920 line:0
 LZFSE compresses it to 1.73 MB.
@@ -20,7 +22,7 @@ Rattle LZFSE decompresses the file.
 
 00:00:14.000 --> 00:00:17.840 line:0
 Rattle LZFSE,
-a formally verified file decompressor.
+file decompression for Apple silicon.
 
 00:00:18.020 --> 00:00:21.920 line:0
 Look closer. The image fills the screen,
@@ -52,48 +54,48 @@ What if the last byte is missing?
 [Low thud] Rattle rejects the file.
 
 00:00:42.300 --> 00:00:45.250 line:0
-Scalar, AVX2 and AVX-512
-share one reference.
+We tested the native Rust version
+against the verified Linux decoder.
 
 00:00:45.300 --> 00:00:49.930 line:0
-Rattle proves they return the same bytes
-or the same error at the same position.
+All 5,142 results matched. The same bytes
+or the same error at the same spot.
 
 00:00:50.000 --> 00:00:53.900 line:0
-[Beat builds] 33 decoder families.
-11 held-out files. One CPU core.
+[Beat builds] 73 files. One Mac.
+One thread on an Apple M3.
 
 00:00:54.000 --> 00:00:57.030 line:0
-Rattle AVX-512 hits 2.200 GB/s
-on a Ryzen 9 8945HS.
+Rattle LZFSE decompresses
+3.158 gigabytes per second.
 
 00:00:57.040 --> 00:00:59.920 line:0
-Crush reaches 1.990 GB/s.
-Apple C reaches 1.259 GB/s.
+Crush reaches 2.835 GB/s.
+The built-in macOS decoder reaches 2.395.
 
 00:01:00.000 --> 00:01:02.340 line:0
-Rattle is 10.6% faster than Crush
+On average, 31.9% faster than macOS
 
 00:01:02.350 --> 00:01:05.900 line:0
-and 74.8% faster than Apple C
-on the 11-file geometric mean.
+and 11.4% faster than Crush
+across the 73 files.
 
 00:01:06.000 --> 00:01:08.710 line:0
-[Rapid clicks] One bar per pass
-shows the lead.
+[Rapid clicks] Rattle LZFSE wins
+all 16 rounds overall.
 
 00:01:08.720 --> 00:01:11.840 line:0
-Rattle won all 64 passes.
-Crush led on both font files.
+The ring shows 69 wins against Crush.
+Crush was faster on four files.
 
 00:01:11.900 --> 00:01:15.080 line:0
 [Beat drops out]
 The bars form a spinning glass ring.
 
 00:01:15.150 --> 00:01:18.080 line:0
-Rattle LZFSE, a formally verified
-file decompressor.
+Rattle LZFSE.
+Native decompression for Mac.
 
 00:01:18.100 --> 00:01:21.960 line:0
+[Music fades] Original Rattle source
 github.com/Muhammad-B-Sayed/rattle-lzfse-decoder
-[Music fades]
